@@ -1,6 +1,6 @@
 {
 	"name": "async-init",
-	"version": "2.0.0",
+	"version": "3.0.0",
 	"description": "Async construction and disposal lifecycle primitives — the missing symbol for constructing asynchronous things.",
 	"keywords": [
 		"AsyncDisposable",
